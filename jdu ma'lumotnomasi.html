@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O‘qish joyidan ma’lumotnoma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f1f5f9;
+      margin: 0;
+      padding: 24px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #1e293b;
+    }
+
+    .doc {
+      background: #ffffff;
+      padding: 36px 32px;
+      border-radius: 12px;
+      max-width: 680px;
+      width: 100%;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #e2e8f0;
+      margin-bottom: 24px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .logo-wrap img {
+      max-width: 340px;
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    h2 {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    .title {
+      text-align: center;
+      margin: 0 0 20px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: 0.02em;
+    }
+
+    .title small {
+      display: block;
+      font-weight: 500;
+      color: #475569;
+      margin-top: 4px;
+      font-size: 0.88rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      border: 1px solid #e2e8f0;
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.45;
+    }
+
+    th {
+      background: #f8fafc;
+      font-weight: 600;
+      width: 45%;
+      color: #334155;
+    }
+
+    td {
+      color: #0f172a;
+      font-weight: 500;
+    }
+
+    .note {
+      margin-top: 24px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #334155;
+      line-height: 1.5;
+    }
+
+    .note span {
+      display: block;
+      font-weight: 400;
+      color: #64748b;
+      font-size: 0.86rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      margin-top: 24px;
+    }
+
+    .print-btn {
+      margin-top: 18px;
+      padding: 11px 22px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s ease;
+    }
+
+    .print-btn:hover {
+      background: #1d4ed8;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 12px 10px;
+      }
+
+      .doc {
+        padding: 22px 16px;
+      }
+
+      .logo-wrap img {
+        max-width: 260px;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+      }
+
+      table, tbody, tr, th, td {
+        display: block;
+        width: 100%;
+      }
+
+      tr {
+        margin-bottom: 10px;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      th, td {
+        border: none;
+        padding: 8px 12px;
+      }
+
+      th {
+        font-size: 0.82rem;
+        padding-bottom: 4px;
+      }
+
+      td {
+        font-size: 0.94rem;
+        padding-top: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .doc {
+        box-shadow: none;
+        border: none;
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .print-btn {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="doc">
+    <div class="header">
+      <div class="logo-wrap">
+        <img src="jdulogo.svg" alt="Japan Digital University logotipi">
+      </div>
+      <h2>Yaponiya raqamli universiteti</h2>
+      <div class="meta">
+        № 498221100087/1<br>
+        Hujjat yaratilgan sana: 18.12.2026
+      </div>
+    </div>
+
+    <h3 class="title">
+      O‘QISH JOYIDAN MA’LUMOTNOMA
+      <small>СПРАВКА С МЕСТА УЧЁБЫ</small>
+    </h3>
+
+    <table>
+      <tr>
+        <th>F.I.Sh. / Ф.И.О.:</th>
+        <td>RIZAYEV ASADBEK TURSUNPO‘LOT O‘G‘LI</td>
+      </tr>
+      <tr>
+        <th>Tug‘ilgan sana / Дата рождения:</th>
+        <td>05.07.2004</td>
+      </tr>
+      <tr>
+        <th>Fuqaroligi / Гражданство:</th>
+        <td>O‘zbekiston Respublikasi fuqarosi</td>
+      </tr>
+      <tr>
+        <th>Ta’lim turi / Вид образования:</th>
+        <td>Bakalavr</td>
+      </tr>
+      <tr>
+        <th>Ta’lim shakli / Форма обучения:</th>
+        <td>Kunduzgi</td>
+      </tr>
+      <tr>
+        <th>Qabul turi / Тип приёма:</th>
+        <td>To‘lov-shartnoma</td>
+      </tr>
+      <tr>
+        <th>O‘qishni boshlagan yil / Год начала обучения:</th>
+        <td>2022</td>
+      </tr>
+      <tr>
+        <th>Fakultet / Факультет:</th>
+        <td>Axborot texnologiyalari menejmenti</td>
+      </tr>
+      <tr>
+        <th>Yo‘nalish / Направление:</th>
+        <td>Dasturiy injiniring</td>
+      </tr>
+      <tr>
+        <th>O‘quv kursi / Курс обучения:</th>
+        <td>5-kurs</td>
+      </tr>
+      <tr>
+        <th>Oliy ta’lim muassasasi / Высшее учебное заведение:</th>
+        <td>Yaponiya raqamli universiteti</td>
+      </tr>
+    </table>
+
+    <div class="note">
+      Ma’lumot so‘ralgan joyga taqdim etish uchun berildi.
+      <span>Справка выдана для представления по месту требования.</span>
+    </div>
+
+    <footer>© 2026 Yaponiya raqamli universiteti</footer>
+  </div>
+
+  <button class="print-btn" onclick="window.print()">Chop etish / PDF saqlash</button>
+</body>
+</html>
